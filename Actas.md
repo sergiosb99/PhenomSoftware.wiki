@@ -1,0 +1,5 @@
+En esta página se almacenará de forma periódica todas las actas a lo largo del tiempo.
+
+* **Acta 1, Martes, 8 de Octubre de 2019: **https://drive.google.com/open?id=1OhZvCzO9TNP8I_2UOvLB4HyCwlMtciFHNOYj9DZEvHI
+* **Acta 2, Martes, 15 de Octubre de 2019: **https://drive.google.com/open?id=1Qn7G6n_BgZFNLHcf3IAPOuVEpFLWL3eDKSQc32MVCK8
+* **Acta 3, Martes, 29 de Octubre de 2019: **https://drive.google.com/open?id=1HDp5rsAXe_-2xrjMOO5PxRSvmsrXzHRZNxTTNsB0OFc
