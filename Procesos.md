@@ -1,4 +1,4 @@
-Para un desarrollo óptimo y decadlidad para todos los proyectos involucrados, se seguirán los siguientes procesos:
+Para un desarrollo óptimo y de calidad para todos los proyectos involucrados, se seguirán los siguientes procesos:
 
 * [Proceso de Planificación de Proyectos](https://drive.google.com/open?id=1ARaOlGQLHDGWbvJCrMAohunanT1I_tDyPwUb98X03HU)
 * [Proceso de Gestión de Requisitos](https://drive.google.com/open?id=19fUtz5060DOXnGSixKtT0e_lwSWOAJyqWjN6nDkE5lE)
