@@ -17,3 +17,5 @@ ____________________________________________________________________
 Se ha definido el proceso de gestión de la configuración, y se ha empezado el plan de la gestión de la configuración sobre el proyecto en cuestión.
 
 Tambíen se ha realizado un cambio tanto en el documento de [Proceso de planificación de proyecto](https://docs.google.com/document/d/1ARaOlGQLHDGWbvJCrMAohunanT1I_tDyPwUb98X03HU/edit?usp=sharing) y en [Planificación de proyecto](https://docs.google.com/document/d/1puKflgJEp-Ly71VyATbfs55ePaK_bUegzuxBHiAoja0/edit?usp=sharing), asignando que no se había documentado el reparto de las iteraciones (se había realizado de forma oral, pero no escrita ni documentada)
+
+Por último, se han tenido que borrar dos ramas que correspondian tambien a la iteración 1, el motivo de dicho borrado han sido errores a la hora de llevar a cabo los 'commit' correspondientes a dicha iteración.
