@@ -19,3 +19,9 @@ Se ha definido el proceso de gestión de la configuración, y se ha empezado el 
 Tambíen se ha realizado un cambio tanto en el documento de [Proceso de planificación de proyecto](https://docs.google.com/document/d/1ARaOlGQLHDGWbvJCrMAohunanT1I_tDyPwUb98X03HU/edit?usp=sharing) y en [Planificación de proyecto](https://docs.google.com/document/d/1puKflgJEp-Ly71VyATbfs55ePaK_bUegzuxBHiAoja0/edit?usp=sharing), asignando que no se había documentado el reparto de las iteraciones (se había realizado de forma oral, pero no escrita ni documentada)
 
 Por último, se han tenido que borrar dos ramas que correspondian tambien a la iteración 1, el motivo de dicho borrado han sido errores a la hora de llevar a cabo los 'commit' correspondientes a dicha iteración.
+
+**13 de noviembre**
+
+Se ha modificado en la planicación del proyecto las iteraciones de forma que ahora la Iteración 3 se corresponde con "Secuenciar estados del box" (antes era "Actualizar estados el box") y la Iteración 4 se corresponde con "Generar lista códigos repuestos" (antes era "Secuenciar estados del box"). Esto se ha debido a un problema de versionado y de subida a un repositorio.
+
+Además, se ha cambiado el nombre del diagrama de clases "DClD_AsignarMecánico", ya que por error se le habia puesto el nombre "DClD_ReservarMecánico".
