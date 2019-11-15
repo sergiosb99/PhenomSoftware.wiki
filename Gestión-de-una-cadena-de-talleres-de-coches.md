@@ -31,7 +31,7 @@ _Commit Iteración 1_
 
 [Enlace a los documentos de la iteración 1 en Drive](https://drive.google.com/drive/folders/1HjXvjcvvvGX8E7qIurVglOyo06RJ6ucU)
 
-[Enlace al archivo de Visual Paradigm](https://drive.google.com/drive/folders/1cGJHGSaXNzRE9nnN72GV_ZhYkiDHNGYM)
+[Enlace al archivo de Visual Paradigm](https://drive.google.com/drive/folders/10f9dPFQFT0_2gbuQp3hHawwHz4aluBTX)
 
 ____________________________________________________________________
 Se ha definido el proceso de gestión de la configuración, y se ha empezado el plan de la gestión de la configuración sobre el proyecto en cuestión.
