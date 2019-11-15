@@ -56,6 +56,6 @@ _Commit Iteración 2_
 
 [Enlace al commit realizado en GitHub](https://github.com/sergiosb99/PhenomSoftware/commit/9876b56d99652faf53bf28a5a90e2460b7bc1e87)
 
-[Enlace a los documentos de la iteración 2 en Drive](https://drive.google.com/drive/folders/1Gf8VwTkFPbVNfMqyoSFkWr4uc_i_vQQU)
+[Enlace a los documentos de la iteración 2 en Drive](https://drive.google.com/drive/folders/14NJg-P_ndhYO4KRMWqumexH8JXA99R0C)
 
 [Enlace al archivo de Visual Paradigm](https://drive.google.com/drive/folders/1Gf8VwTkFPbVNfMqyoSFkWr4uc_i_vQQU)
