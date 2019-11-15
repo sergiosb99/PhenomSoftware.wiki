@@ -23,6 +23,8 @@ _Commit Iteración 0_
 
 Sin embargo, la rama que se había creado correspondiente a la iteración 1 ha tenido que ser borrada, ya que cuando se creó dicha rama, el proyecto como se ha señalado anteriormente, no estaba creado, por tanto, se le ha sustituido por otra donde ya sí se encuentra la versión 1.0.0 del proyecto de Maven creado.
 
+Phenom Software ha realizado hoy un commit perteneciente a la iteración 1.
+
 _Commit Iteración 1_
 
 [Enlace al commit realizado en GitHub](_Commit Iteración 0_
@@ -51,9 +53,6 @@ Además, se ha cambiado el nombre del diagrama de clases "DClD_AsignarMecánico"
 Para facilidad del usuario hemos cambiado el nombre de los diagramas de clases y en vez de hacer referencia al caso de uso del que tratan, indican la iteración que le corresponde. 
 
 Phenom Software ha realizado hoy un commit perteneciente a la iteración 2, sobre el caso de uso "Reserva de Box".
-[Enlace al commit de la iteración 2 en GitHub](https://github.com/sergiosb99/PhenomSoftware/commit/9876b56d99652faf53bf28a5a90e2460b7bc1e87)
-[Enlace a los documentos de la iteración 2 en Drive](https://drive.google.com/drive/u/0/folders/14NJg-P_ndhYO4KRMWqumexH8JXA99R0C)
-[Enlace al archivo de Visual Paradigm](https://drive.google.com/drive/u/0/folders/1Gf8VwTkFPbVNfMqyoSFkWr4uc_i_vQQU)
 
 _Commit Iteración 2_
 
