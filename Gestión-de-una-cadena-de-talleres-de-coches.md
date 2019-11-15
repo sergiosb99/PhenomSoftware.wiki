@@ -25,3 +25,12 @@ Por último, se han tenido que borrar dos ramas que correspondian tambien a la i
 Se ha modificado en la planicación del proyecto las iteraciones de forma que ahora la Iteración 3 se corresponde con "Secuenciar estados del box" (antes era "Actualizar estados el box") y la Iteración 4 se corresponde con "Generar lista códigos repuestos" (antes era "Secuenciar estados del box"). Esto se ha debido a un problema de versionado y de subida a un repositorio.
 
 Además, se ha cambiado el nombre del diagrama de clases "DClD_AsignarMecánico", ya que por error se le habia puesto el nombre "DClD_ReservarMecánico".
+
+**15 de noviembre**
+
+Para facilidad del usuario hemos cambiado el nombre de los diagramas de clases y en vez de hacer referencia al caso de uso del que tratan, indican la iteración que le corresponde. 
+
+Phenom Software ha realizado hoy un commit perteneciente a la iteración 2, sobre el caso de uso "Reserva de Box".
+[Enlace al commit de la iteración 2 en GitHub](https://github.com/sergiosb99/PhenomSoftware/commit/9876b56d99652faf53bf28a5a90e2460b7bc1e87)
+[Enlace a los documentos de la iteración 2 en Drive](https://drive.google.com/drive/u/0/folders/14NJg-P_ndhYO4KRMWqumexH8JXA99R0C)
+[Enlace al archivo de Visual Paradigm](https://drive.google.com/drive/u/0/folders/1Gf8VwTkFPbVNfMqyoSFkWr4uc_i_vQQU)
