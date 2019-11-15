@@ -14,8 +14,11 @@ Phenom Software ha realizado hoy un commit perteneciente a la iteración 0, fuer
 
 __Commit Iteración 0__
 [Enlace al commit realizado en GitHub](https://github.com/sergiosb99/PhenomSoftware/commit/270ece79d9691bcbdd07dc4fec7afecfe77cd9e7)
+
 [Enlace a los documentos de la iteración 0 en Drive](https://drive.google.com/drive/folders/1gDKpQM322MSm3HDkRXFexYt8IIoWZDha)
+
 [Enlace al archivo de Visual Paradigm](https://drive.google.com/drive/folders/1y9EFshUWTkzri3rAqC8MWuYCZkyNeSzZ)
+
 
 Sin embargo, la rama que se había creado correspondiente a la iteración 1 ha tenido que ser borrada, ya que cuando se creó dicha rama, el proyecto como se ha señalado anteriormente, no estaba creado, por tanto, se le ha sustituido por otra donde ya sí se encuentra la versión 1.0.0 del proyecto de Maven creado.
 ____________________________________________________________________
