@@ -68,3 +68,6 @@ _Commit Iteración 2_
 **19 de noviembre**
 
 A partir de hoy se ha generado un plan de gestión de la configuración que se encuentra en el siguiente [enlace](https://drive.google.com/open?id=1UjLzj-LI-sHu5HY_MOslItgsc8-GxKTWCb9CKqcCewg), que se basa en el [Proceso de Gestión de la Configuración](https://drive.google.com/open?id=1EPTTtu9udyvKCemPf6yZ3b3TmmhZWyaUjgXbUzYP-Y8) del sistema.
+
+Durante las etapas de diseño y análisis se ha detectado que en las anteriores iteraciones no se habían creado los suficientes diagramas, como el diagrama de clases de análisis. A partir de este momento, toda iteración realizará dicha tarea. 
+
