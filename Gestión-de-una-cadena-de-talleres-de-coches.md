@@ -46,6 +46,10 @@ Se ha modificado en la planicación del proyecto las iteraciones de forma que ah
 
 Además, se ha cambiado el nombre del diagrama de clases "DClD_AsignarMecánico", ya que por error se le habia puesto el nombre "DClD_ReservarMecánico".
 
+**13 de noviembre**
+
+Se ha modificado el formato de algunos documentos auxiliares del proyecto para cumplir el proceso de gestión de la configuración.
+
 **15 de noviembre**
 
 Para facilidad del usuario hemos cambiado el nombre de los diagramas de clases y en vez de hacer referencia al caso de uso del que tratan, indican la iteración que le corresponde. 
@@ -59,3 +63,5 @@ _Commit Iteración 2_
 [Enlace a los documentos de la iteración 2 en Drive](https://drive.google.com/drive/folders/14NJg-P_ndhYO4KRMWqumexH8JXA99R0C)
 
 [Enlace al archivo de Visual Paradigm](https://drive.google.com/drive/folders/1Gf8VwTkFPbVNfMqyoSFkWr4uc_i_vQQU)
+
+***
