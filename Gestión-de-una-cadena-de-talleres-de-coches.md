@@ -71,3 +71,4 @@ A partir de hoy se ha generado un plan de gestión de la configuración que se e
 
 Durante las etapas de diseño y análisis se ha detectado que en las anteriores iteraciones no se habían creado los suficientes diagramas, como el diagrama de clases de análisis. A partir de este momento, toda iteración realizará dicha tarea. 
 
+Se ha editado la planificación del proyecto, introduciendo una mejor información de las fechas claves del proyecto y las versiones esperadas al final de cada iteración, siguiendo el plan de gestión de la configuración descrito previamente.
