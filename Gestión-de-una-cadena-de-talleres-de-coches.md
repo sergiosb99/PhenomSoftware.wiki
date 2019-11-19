@@ -65,3 +65,6 @@ _Commit Iteración 2_
 [Enlace al archivo de Visual Paradigm](https://drive.google.com/drive/folders/1Gf8VwTkFPbVNfMqyoSFkWr4uc_i_vQQU)
 
 ***
+**19 de noviembre**
+
+A partir de hoy se ha generado un plan de gestión de la configuración que se encuentra en el siguiente [enlace](https://drive.google.com/open?id=1UjLzj-LI-sHu5HY_MOslItgsc8-GxKTWCb9CKqcCewg), que se basa en el [Proceso de Gestión de la Configuración](https://drive.google.com/open?id=1EPTTtu9udyvKCemPf6yZ3b3TmmhZWyaUjgXbUzYP-Y8) del sistema.
