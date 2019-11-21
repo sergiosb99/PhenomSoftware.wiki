@@ -72,3 +72,17 @@ A partir de hoy se ha generado un plan de gestión de la configuración que se e
 Durante las etapas de diseño y análisis se ha detectado que en las anteriores iteraciones no se habían creado los suficientes diagramas, como el diagrama de clases de análisis. A partir de este momento, toda iteración realizará dicha tarea. 
 
 Se ha editado la planificación del proyecto, introduciendo una mejor información de las fechas claves del proyecto y las versiones esperadas al final de cada iteración, siguiendo el plan de gestión de la configuración descrito previamente.
+
+***
+**22 de noviembre**
+Phenom Software ha realizado hoy un commit perteneciente a la iteración 3, sobre el caso de uso "Secuenciar estado".
+
+_Commit Iteración 3_
+
+[Enlace al commit realizado en GitHub](https://github.com/sergiosb99/PhenomSoftware/commit/d196e9f8c8193e365e3d9fb874cf2697a43493fd)
+
+[Enlace a los documentos de la iteración 3 en Drive](https://drive.google.com/open?id=1JyqgijjyRLwrAgoRIc4pUeQfdPrb6N_s)
+
+[Enlace al archivo de Visual Paradigm](https://drive.google.com/open?id=1G0j7d3PTgMNPN2ZLfsks52MI06m_kEY2)
+
+Además, se ha detectado que durante las dos iteraciones previas se ha realizado mal el guardado de los diagramas. Se ha creado una carpeta denominada iteraciones en la que a partir de ahora se irá guardando carpetas que contendrán todos los diagramas necesarios de cada iteración. En la mayor brevedad posible se modificará uno de los procesos para poder permitir una mejora en el desarrollo de las disciplinas de análisis y diseño en la iteración
