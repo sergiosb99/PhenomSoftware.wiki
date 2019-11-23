@@ -74,7 +74,7 @@ Durante las etapas de diseño y análisis se ha detectado que en las anteriores 
 Se ha editado la planificación del proyecto, introduciendo una mejor información de las fechas claves del proyecto y las versiones esperadas al final de cada iteración, siguiendo el plan de gestión de la configuración descrito previamente.
 
 ***
-**22 de noviembre**
+**21 de noviembre**
 Phenom Software ha realizado hoy un commit perteneciente a la iteración 3, sobre el caso de uso "Secuenciar estado".
 
 _Commit Iteración 3_
@@ -86,3 +86,8 @@ _Commit Iteración 3_
 [Enlace al archivo de Visual Paradigm](https://drive.google.com/open?id=1G0j7d3PTgMNPN2ZLfsks52MI06m_kEY2)
 
 Además, se ha detectado que durante las dos iteraciones previas se ha realizado mal el guardado de los diagramas. Se ha creado una carpeta denominada iteraciones en la que a partir de ahora se irá guardando carpetas que contendrán todos los diagramas necesarios de cada iteración. En la mayor brevedad posible se modificará uno de los procesos para poder permitir una mejora en el desarrollo de las disciplinas de análisis y diseño en la iteración
+
+***
+**23 de noviembre**
+
+Se han modificado los procesos de gestión de análisis y gestión de diseño al detectar que no se habían realizado de manera correcta anteriormente. Se ha corregido según la experiencia en la última iteración, en la que se ha visto que faltaban tareas por definir.
