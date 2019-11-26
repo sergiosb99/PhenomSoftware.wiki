@@ -2,6 +2,11 @@ Este proyecto consiste en crear un sistema que automatice la gestión de una cad
 
 Primeramente, se han tenido que capturar los requisitos del sistema, para poder identificar los requisitos funcionales. Estos requisitos han sido recogidos en el siguiente [enlace](https://drive.google.com/open?id=1Lna6A5L4tDAHJpPbXC6lffl9H2kxAwuBpiCbxikoWxo). Después de identificar los requisitos funcionales, se ha procedido a hacer un diagrama de manera general de algunos de los Casos de Uso del sistema. Puedes ver dicho diagrama en la siguiente [carpeta de drive](https://drive.google.com/drive/folders/1cGJHGSaXNzRE9nnN72GV_ZhYkiDHNGYM?usp=sharing). Tras eso, se ha realizado la planificación del proyecto, para poder ponerlo en marcha. En dicho [documento](https://drive.google.com/drive/folders/1cGJHGSaXNzRE9nnN72GV_ZhYkiDHNGYM?usp=sharing), se ha procedido a priorizar los Casos de Uso del sistema, se han mapeado a iteraciones, se ha hecho una estimación de tiempo en horas para poder realizar cada iteración, se ha estimado el coste del proyecto y se han determinado las fechas estimadas de terminación de iteraciones y del proyecto. Dicho documento se realizado siguiendo el proceso de gestión de planificación de proyectos que se ha realizado previamente. Puedes visualizar dicho proceso [aquí](https://drive.google.com/open?id=1ARaOlGQLHDGWbvJCrMAohunanT1I_tDyPwUb98X03HU). También, si lo deseas, puedes ver todos los procesos que utilizamos en este [enlace](https://drive.google.com/open?id=1ARaOlGQLHDGWbvJCrMAohunanT1I_tDyPwUb98X03HU).
 
+_______________________________________________________________
+CALIDAD DEL PRODUCTO DE SOFTWARE   -------> [AQUÍ](https://docs.google.com/document/d/1Nu6k4w2g7QeUZURD3V791CoPKo6A4nel-ottm3dY6uc/edit#heading=h.kk1966kbedef)
+
+En este documento se mide la calidad de este proyecto, eligiendo un conjunto de características de calidad, de las cuales se estudiará cómo pueden influir en el desarrollo del proyecto software.
+_______________________________________________________________
 **6 de noviembre**
 
 Se ha cambiado el proceso de planificación de proyectos para determinar que por cada final de iteración se subirá un commit con todos los documentos generados en dicha iteración.
