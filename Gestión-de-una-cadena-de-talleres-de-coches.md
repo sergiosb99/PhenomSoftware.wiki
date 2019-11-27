@@ -96,3 +96,14 @@ Además, se ha detectado que durante las dos iteraciones previas se ha realizado
 **23 de noviembre**
 
 Se han modificado los procesos de gestión de análisis y gestión de diseño al detectar que no se habían realizado de manera correcta anteriormente. Se ha corregido según la experiencia en la última iteración, en la que se ha visto que faltaban tareas por definir.
+______________________________________________________________________________________
+**27 de noviembre**
+Phenom Software ha realizado hoy un commit perteneciente a la iteración 4, sobre el caso de uso "Generar lista códigos repuesto".
+
+_Commit Iteración 4_
+
+[Enlace al commit realizado en GitHub](https://github.com/sergiosb99/PhenomSoftware/commit/7df06eb18a16c9638e5a3dc4a88fdef6d3fd5914)
+
+[Enlace a los documentos de la iteración 4 en Drive](https://drive.google.com/drive/folders/1zUDEbj_RKiCsDrm5f5dyEeTidY1R9J6i)
+
+[Enlace al archivo de Visual Paradigm](https://drive.google.com/drive/folders/1lyqumsHaAVpV7REAb8Cs3vo_cD0zV-74)
