@@ -112,8 +112,24 @@ ________________________________________________________________________________
 
 En esta fecha, el proyecto realizado por Phenom Software ha entrado en la fase de Transición, y al llevar a cabo las actividades propias de esta fase, se ha detectado un defecto en el proyecto.
 
-En la iteración 1 y la iteración 2 hay dos clases con el mismo nombre, GestorReservas, sin embargo, la intención de las dos clases no es la misma, es decir, el GestorReservas de la 2 no señala que se tenga que hacer un aditivo en el GestorReservas de la iteración 1, ya que la funcionalidad para lo que están diseñados es completamente diferentes.
+En la iteración 1 y la iteración 2 hay una clase con el mismo nombre, GestorReservas, sin embargo, la intención de esta clase no es la misma en las dos iteraciones, es decir, el GestorReservas de la iteración 2 no señala que se tenga que hacer un aditivo en el GestorReservas de la iteración 1, ya que la funcionalidad para lo que están diseñados es completamente diferentes.
+
+No confundir este caso con la repetición de la interfaz de usuario de ambas iteraciones, ya que es la misma, por lo tanto, en la iteración 2 se ha creado una dependencia al modulo de la iteración 1 usando Maven. 
 
 Por tanto, se ha tomado la decisión de crear tanto en Github como en Drive, todos los soportes (rama en Github, y carpetas en Drive) necesarios para llevar a cabo la Iteración 1 Modificada, en la cual se cambia el nombre de GestorReservas por GestorAsignacion, ya que se considera que es mas apropiado para el caso de uso implementado en dicha iteracción.
 
+Por último, destacar que se ha aprovechado para crear todos los diagramas que se empezaron a implementar a partir de la iteración 3, todos estos diagramas se pueden consultar tanto en la documentación como en el archivo .vpp de la Iteración 1 Modificada, todo ello se puede consultar en drive, usando los enlaces del commit que encontrarás a continuación.
+
 A pesar de este fallo detectado, Phenom Software no va a tener que cambiar sus fechas de entrega, ya que se ha llegado a esta etapa con el suficiente margen como poder solucionar el fallo sin producir ningún retraso.
+______________________________________________________________________________________
+**28 de noviembre**
+Phenom Software ha realizado hoy un commit perteneciente a la iteración 5, en dicho commit como se ha explicado anteriormente se ha llevado a cabo de nuevo la implementación del caso de uso de la iteración 1, por lo que todo el contenido de este commit lleva como nombre "Iteración 1 Modificada".
+
+_Commit Iteración 5_
+
+[Enlace al commit realizado en GitHub](https://github.com/sergiosb99/PhenomSoftware/commit/bbb6df9ebc4b50c099f5af60e9d7197096846543)
+
+[Enlace a los documentos de la iteración 1 modificada en Drive](https://drive.google.com/drive/folders/1wKrbk3C7WenVu0xHlRTzrYUFw_vCQ9Ve)
+
+[Enlace al archivo de Visual Paradigm](https://drive.google.com/drive/folders/11kgpzxAdGnQTwUGa3jptg85BbAHSh8VP)
+_______________________________________________________________________________________
