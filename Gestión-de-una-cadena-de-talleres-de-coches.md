@@ -114,8 +114,6 @@ En esta fecha, el proyecto realizado por Phenom Software ha entrado en la fase d
 
 En la iteración 1 y la iteración 2 hay una clase con el mismo nombre, GestorReservas, sin embargo, la intención de esta clase no es la misma en las dos iteraciones, es decir, el GestorReservas de la iteración 2 no señala que se tenga que hacer un aditivo en el GestorReservas de la iteración 1, ya que la funcionalidad para lo que están diseñados es completamente diferentes.
 
-No confundir este caso con la repetición de la interfaz de usuario de ambas iteraciones, ya que es la misma, por lo tanto, en la iteración 2 se ha creado una dependencia al modulo de la iteración 1 usando Maven. 
-
 Por tanto, se ha tomado la decisión de crear tanto en Github como en Drive, todos los soportes (rama en Github, y carpetas en Drive) necesarios para llevar a cabo la Iteración 1 Modificada, en la cual se cambia el nombre de GestorReservas por GestorAsignacion, ya que se considera que es mas apropiado para el caso de uso implementado en dicha iteracción.
 
 Por último, destacar que se ha aprovechado para crear todos los diagramas que se empezaron a implementar a partir de la iteración 3, todos estos diagramas se pueden consultar tanto en la documentación como en el archivo .vpp de la Iteración 1 Modificada, todo ello se puede consultar en drive, usando los enlaces del commit que encontrarás a continuación.
