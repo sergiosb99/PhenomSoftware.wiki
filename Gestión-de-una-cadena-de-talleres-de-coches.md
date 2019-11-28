@@ -110,7 +110,7 @@ _Commit Iteración 4_
 _______________________________________________________________________________________
 **28 de noviembre**
 
-En esta fecha, el proyecto realizado por Phenom Software ha entrado en la fase de Transición, y al llevar a cabo las actividades propias de esta fase, se ha detectado un defecto en nuestro proyecto.
+En esta fecha, el proyecto realizado por Phenom Software ha entrado en la fase de Transición, y al llevar a cabo las actividades propias de esta fase, se ha detectado un defecto en el proyecto.
 
 En la iteración 1 y la iteración 2 hay dos clases con el mismo nombre, GestorReservas, sin embargo, la intención de las dos clases no es la misma, es decir, el GestorReservas de la 2 no señala que se tenga que hacer un aditivo en el GestorReservas de la iteración 1, ya que la funcionalidad para lo que están diseñados es completamente diferentes.
 
