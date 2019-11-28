@@ -107,3 +107,12 @@ _Commit Iteración 4_
 [Enlace a los documentos de la iteración 4 en Drive](https://drive.google.com/drive/folders/1zUDEbj_RKiCsDrm5f5dyEeTidY1R9J6i)
 
 [Enlace al archivo de Visual Paradigm](https://drive.google.com/drive/folders/1lyqumsHaAVpV7REAb8Cs3vo_cD0zV-74)
+_______________________________________________________________________________________
+**28 de noviembre**
+En esta fecha, el proyecto realizado por Phenom Software ha entrado en la fase de Transición, y al llevar a cabo las actividades propias de esta fase, se ha detectado un defecto en nuestro proyecto.
+
+En la iteración 1 y la iteración 2 hay dos clases con el mismo nombre, GestorReservas, sin embargo, la intención de las dos clases no es la misma, es decir, el GestorReservas de la 2 no señala que se tenga que hacer un aditivo en el GestorReservas de la iteración 1, ya que la funcionalidad para lo que están diseñados es completamente diferentes.
+
+Por tanto, se ha tomado la decisión de crear tanto en Github como en Drive, todos los soportes (rama en Github, y carpetas en Drive) necesarios para llevar a cabo la Iteración 1 Modificada, en la cual cambiamos el nombre de GestorReservas por GestorAsignacion, ya que consideramos que es mas apropiado para el caso de uso implementado en dicha iteracción.
+
+A pesar de este fallo detectado, Phenom Software no va a tener que cambiar sus fechas de entrega, ya que se ha llegado a esta etapa con el suficiente margen como poder solucionar el fallo sin producir ningún retraso.
