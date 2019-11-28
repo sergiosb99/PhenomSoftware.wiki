@@ -114,6 +114,6 @@ En esta fecha, el proyecto realizado por Phenom Software ha entrado en la fase d
 
 En la iteración 1 y la iteración 2 hay dos clases con el mismo nombre, GestorReservas, sin embargo, la intención de las dos clases no es la misma, es decir, el GestorReservas de la 2 no señala que se tenga que hacer un aditivo en el GestorReservas de la iteración 1, ya que la funcionalidad para lo que están diseñados es completamente diferentes.
 
-Por tanto, se ha tomado la decisión de crear tanto en Github como en Drive, todos los soportes (rama en Github, y carpetas en Drive) necesarios para llevar a cabo la Iteración 1 Modificada, en la cual cambiamos el nombre de GestorReservas por GestorAsignacion, ya que consideramos que es mas apropiado para el caso de uso implementado en dicha iteracción.
+Por tanto, se ha tomado la decisión de crear tanto en Github como en Drive, todos los soportes (rama en Github, y carpetas en Drive) necesarios para llevar a cabo la Iteración 1 Modificada, en la cual se cambia el nombre de GestorReservas por GestorAsignacion, ya que se considera que es mas apropiado para el caso de uso implementado en dicha iteracción.
 
 A pesar de este fallo detectado, Phenom Software no va a tener que cambiar sus fechas de entrega, ya que se ha llegado a esta etapa con el suficiente margen como poder solucionar el fallo sin producir ningún retraso.
