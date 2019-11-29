@@ -131,3 +131,8 @@ _Commit Iteración 5_
 
 [Enlace al archivo de Visual Paradigm](https://drive.google.com/drive/folders/11kgpzxAdGnQTwUGa3jptg85BbAHSh8VP)
 _______________________________________________________________________________________
+**29 de noviembre**
+
+Hoy ha finalizado la última iteración del proyecto, la iteración 5, y la junta directiva de Phenom Software se ha reunido para aprobar toda la documentación utilizada a lo largo de todo este tiempo para la realización del proyecto.
+
+Por último, se ha valorado si el proyecto ha alcanzado los objetivos y las expectativas generadas antes de empezar, y al ser la respuesta afirmativa, finalmente, la directiva de Phenom Software y sus empleados, han dado por concluido el proyecto.
