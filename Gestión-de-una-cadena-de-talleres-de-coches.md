@@ -116,7 +116,7 @@ En la iteración 1 y la iteración 2 hay una clase con el mismo nombre, GestorRe
 
 Por tanto, se ha tomado la decisión de crear tanto en Github como en Drive, todos los soportes (rama en Github, y carpetas en Drive) necesarios para llevar a cabo la Iteración 1 Modificada, en la cual se cambia el nombre de GestorReservas por GestorAsignacion, ya que se considera que es mas apropiado para el caso de uso implementado en dicha iteracción.
 
-Por último, destacar que se ha aprovechado para crear todos los diagramas que se empezaron a implementar a partir de la iteración 3, todos estos diagramas se pueden consultar tanto en la documentación como en el archivo .vpp de la Iteración 1 Modificada, todo ello se puede consultar en drive, usando los enlaces del commit que encontrarás a continuación.
+Por último, destacar que se ha aprovechado para crear todos los diagramas que se empezaron a implementar a partir de la iteración 3, (utilizando los procesos que se habían modificado en las iteraciones anteriores ya que se había detectado que les faltaban ciertas tareas por añadir) todos estos diagramas se pueden consultar tanto en la documentación como en el archivo .vpp de la Iteración 1 Modificada, todo ello se puede consultar en drive, usando los enlaces del commit que encontrarás a continuación.
 
 A pesar de este fallo detectado, Phenom Software no va a tener que cambiar sus fechas de entrega, ya que se ha llegado a esta etapa con el suficiente margen como poder solucionar el fallo sin producir ningún retraso.
 ______________________________________________________________________________________
@@ -134,5 +134,7 @@ ________________________________________________________________________________
 **29 de noviembre**
 
 Hoy ha finalizado la última iteración del proyecto, la iteración 5, y la junta directiva de Phenom Software se ha reunido para aprobar toda la documentación utilizada a lo largo de todo este tiempo para la realización del proyecto.
+
+Se han modificado ciertos procesos y el plan de la gestión de la configuración por si es necesario en un posible futuro. Además se han aprobado todas las últimas versiones de los documentos subidos en drive.
 
 Por último, se ha valorado si el proyecto ha alcanzado los objetivos y las expectativas generadas antes de empezar, y al ser la respuesta afirmativa, finalmente, la directiva de Phenom Software y sus empleados han dado por concluido el proyecto.
